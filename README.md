@@ -26,6 +26,7 @@ onlineFCL为面向在线持续学习的算法复现代码
     [0,1,2],[3,4,5],[6,7,8,9]
   ]
 }
+
 对比实验的参数为
   --dataset_name cifar10/FashionMNIST
   --n_clients 3
