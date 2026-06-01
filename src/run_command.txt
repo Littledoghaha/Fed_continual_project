@@ -1,0 +1,93 @@
+# 终端1
+python main.py fed_continual /root/autodl-tmp/test/src/config.json
+
+# 终端2
+python main.py all /root/autodl-tmp/test/src/config_fashionmnist.json
+
+# 用于对比实验（学习率0.001）
+（1）cifar10，3个连续任务
+python main.py fed_continual /root/autodl-tmp/test/src/config_cifar10.json
+结果： Results saved to: results/cifar10_fed_continual_20260512_134350 (  "final_avg_test_acc": 0.08333333333333333)
+
+（2）fashionmnist，3个连续任务
+python main.py fed_continual /root/autodl-tmp/test/src/config_fashionmnist.json
+结果： Results saved to: results/fashionmnist_fed_continual_20260512_134540 (  "final_avg_test_acc": 0.8264722222222223)
+
+（3）cifar10，5个连续任务
+python main.py fed_continual /root/autodl-tmp/test/src/config_cifar101.json
+结果： Results saved to: results/cifar10_fed_continual_20260512_135110 (  "final_avg_test_acc": 0.1)
+
+（4）fashionmnist，5个连续任务
+python main.py fed_continual /root/autodl-tmp/test/src/config_fashionmnist1.json
+结果： Results saved to: results/fashionmnist_fed_continual_20260512_142311 (  "final_avg_test_acc": 0.7766)
+
+# 用于自己的实验（学习率0.0001）
+（1）cifar10，3个连续任务
+python main.py all /root/autodl-tmp/test/src/config_ori_cifar10_3.json
+
+（2）fashionmnist，3个连续任务
+python main.py all /root/autodl-tmp/test/src/config_ori_fashionmnist_3.json
+结果：Results saved to: results/fashionmnist_fed_continual_20260513_060529/replay
+
+（3）cifar10，5个连续任务
+python main.py all /root/autodl-tmp/test/src/config_ori_cifar10_5.json
+结果：src/results/cifar10_fed_continual_20260513_010511 （"final_avg_test_acc": 0.1）
+
+（4）fashionmnist，5个连续任务
+python main.py all /root/autodl-tmp/test/src/config_ori_fashionmnist_5.json
+结果：Results saved to: results/fashionmnist_fed_continual_20260513_084038/replay
+
+
+python main.py centralized /root/autodl-tmp/test/src/config_ori_cifar10_3.json
+python main.py federated /root/autodl-tmp/test/src/config_ori_cifar10_3.json
+python main.py continual /root/autodl-tmp/test/src/config_ori_cifar10_3.json
+python main.py fed_continual /root/autodl-tmp/test/src/config_ori_cifar10_3.json
+
+# 项目结构
+src/
+├── main.py                    # 项目主入口
+├── config_cifar10.json           # 配置文件
+├── config_fashionmnist.json     # 配置文件
+├── introduce.md               # 本文档
+├── requirements.txt           # Python 依赖包列表
+├── core/                      # 核心算法模块
+│   ├── __init__.py
+│   ├── fedavg.py              # 联邦平均算法
+│   ├── model.py               # 模型定义
+│   ├── train_eval.py          # 训练与评估
+│   ├── continual.py           # 持续学习相关
+│   └── fed_continual.py       # 联邦持续学习
+├── data/                      # 数据集原始文件
+│   ├── FashionMNIST         # FashionMNIST测试数据
+│       ├── raw
+│               ├──t10k-images-idx3-ubyte
+│               ├──t10k-labels-idx1-ubyte
+│               ├──train-images-idx3-ubyte
+│               ├──train-labels-idx1-ubyte
+│   └── cifar-10-batches-py/   # CIFAR-10 数据集
+│       ├── batches.meta
+│       ├── data_batch_1
+│       ├── data_batch_2
+│       ├── data_batch_3
+│       ├── data_batch_4
+│       ├── data_batch_5
+│       ├── readme.html
+│       └── test_batch
+├── datasets/                  # 数据集处理
+│   ├── __init__.py
+│   ├── cifar_fashionmnist.py    # 数据集加载
+│   ├── data_loader.py         # 数据流程编排
+│   ├── data_split.py          # 数据集分割
+│   └── client_dataloader.py   # DataLoader 工具
+├── experiments/               # 实验脚本
+│   ├── __init__.py
+│   ├── centralized.py         # 集中式学习脚本
+│   ├── fedavg.py              # 联邦学习脚本
+│   ├── continual.py           # 持续学习脚本
+│   └── federated_continual.py # 联邦持续学习脚本
+├── results/                   # 实验结果存储
+└── utils/                     # 工具模块
+    ├── check_data_pipeline.py # 数据管道检查
+    ├── config.py              # 配置管理
+    ├── results_standard.py    # 标准学习结果处理
+    └── results_continual.py   # 持续学习结果处理

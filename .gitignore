@@ -1,0 +1,7 @@
+src/data/
+*.mat
+*.pdf
+*.pth
+*.log
+*.pkl
+tmp

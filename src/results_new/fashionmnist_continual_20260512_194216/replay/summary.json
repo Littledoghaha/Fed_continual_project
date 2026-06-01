@@ -1,0 +1,22 @@
+{
+  "experiment_name": "fashionmnist_continual",
+  "use_replay": true,
+  "num_tasks": 5,
+  "num_rounds_per_phase": 150,
+  "local_epochs": 5,
+  "replay_fraction": 0.2,
+  "task_reference_acc": {
+    "0": 0.987,
+    "1": 0.9445,
+    "2": 0.899,
+    "3": 0.742,
+    "4": 0.9475
+  },
+  "final_forgetting": 0.198625,
+  "final_task1_test_acc": 0.8705,
+  "final_task2_test_acc": 0.7775,
+  "final_task3_test_acc": 0.636,
+  "final_task4_test_acc": 0.494,
+  "final_task5_test_acc": 0.9475,
+  "final_avg_test_acc": 0.7451000000000001
+}

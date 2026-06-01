@@ -1,0 +1,21 @@
+{
+  "dataset": "cifar10",
+  "num_clients": 3,
+  "num_rounds": 2,
+  "local_epochs": 2,
+  "train_batch_size": 32,
+  "test_batch_size": 32,
+  "lr": 0.0001,
+  "weight_decay": 0.0,
+  "seed": 42,
+  "device": "cuda:0",
+  "use_replay": true,
+  "replay_fraction": 0.2,
+  "lambda_l1": 0.0001,
+  "lambda_mask": 0.0001,
+  "resume": false,
+  "save_interval": 10,
+  "task_classes": [
+    [0,1,2],[3,4,5],[6,7,8,9]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "experiment_name": "cifar10_federated",
+  "num_rounds": 150,
+  "local_epochs": 3,
+  "num_clients": 3,
+  "final_val_acc": 0.8278,
+  "final_val_loss": 0.6140340219497681,
+  "final_test_acc": 0.8177,
+  "final_test_loss": 0.6620827901363373
+}

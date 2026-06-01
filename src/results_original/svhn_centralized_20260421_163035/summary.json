@@ -1,0 +1,9 @@
+{
+  "experiment_name": "svhn_centralized",
+  "num_epochs": 150,
+  "final_val_acc": 0.9447174447174447,
+  "final_val_loss": 0.2359370455143802,
+  "final_test_acc": 0.9424938537185003,
+  "final_test_loss": 0.23515689657965574,
+  "total_time_sec": 1809.0799307823181
+}

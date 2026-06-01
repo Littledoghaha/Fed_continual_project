@@ -1,0 +1,47 @@
+(1)cifar10 3个连续任务
+python main_OFCL.py \
+  --dataset_name cifar10 \
+  --n_clients 3 \
+  --n_tasks 3 \
+  --optimizer adam \
+  --batch_size 32 \
+  --lr 0.001 \
+  --local_epochs 5 \
+  --max_iters_per_task 100 \
+  --n_runs 1
+
+(2)cifar10 5个连续任务
+python main_OFCL.py \
+  --dataset_name cifar10 \
+  --n_clients 3 \
+  --n_tasks 5 \
+  --optimizer adam \
+  --batch_size 32 \
+  --lr 0.001 \
+  --local_epochs 5 \
+  --max_iters_per_task 100 \
+  --n_runs 1
+
+(3)fashionmnist 3个连续任务
+python main_OFCL.py \
+  --dataset_name FashionMNIST \
+  --n_clients 3 \
+  --n_tasks 3 \
+  --optimizer adam \
+  --batch_size 32 \
+  --lr 0.001 \
+  --local_epochs 5 \
+  --max_iters_per_task 100 \
+  --n_runs 1
+
+(4)fashionmnist 5个连续任务
+python main_OFCL.py \
+  --dataset_name FashionMNIST \
+  --n_clients 3 \
+  --n_tasks 5 \
+  --optimizer adam \
+  --batch_size 32 \
+  --lr 0.001 \
+  --local_epochs 5 \
+  --max_iters_per_task 100 \
+  --n_runs 1

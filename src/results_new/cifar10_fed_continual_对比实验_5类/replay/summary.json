@@ -1,0 +1,22 @@
+{
+  "experiment_name": "cifar10_fed_continual",
+  "use_replay": true,
+  "num_tasks": 5,
+  "num_rounds_per_phase": 100,
+  "local_epochs": 5,
+  "replay_fraction": 0.2,
+  "task_reference_acc": {
+    "0": 0.9345,
+    "1": 0.5,
+    "2": 0.5,
+    "3": 0.5,
+    "4": 0.5
+  },
+  "final_forgetting": 0.608625,
+  "final_task1_test_acc": 0.0,
+  "final_task2_test_acc": 0.0,
+  "final_task3_test_acc": 0.0,
+  "final_task4_test_acc": 0.0,
+  "final_task5_test_acc": 0.5,
+  "final_avg_test_acc": 0.1
+}

@@ -1,0 +1,9 @@
+{
+  "experiment_name": "cifar10_centralized",
+  "num_epochs": 150,
+  "final_val_acc": 0.84,
+  "final_val_loss": 0.5584233509063721,
+  "final_test_acc": 0.8379,
+  "final_test_loss": 0.6072201591491699,
+  "total_time_sec": 1785.1263058185577
+}

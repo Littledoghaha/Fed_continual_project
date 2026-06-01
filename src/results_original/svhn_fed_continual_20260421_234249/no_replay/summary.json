@@ -1,0 +1,18 @@
+{
+  "experiment_name": "svhn_fed_continual",
+  "use_replay": false,
+  "num_tasks": 3,
+  "num_rounds_per_phase": 150,
+  "local_epochs": 3,
+  "replay_fraction": 0.0,
+  "task_reference_acc": {
+    "0": 0.9808042212518195,
+    "1": 0.9663628193606368,
+    "2": 0.9671769411115708
+  },
+  "final_forgetting": 0.9735835203062282,
+  "final_task1_test_acc": 0.0,
+  "final_task2_test_acc": 0.0,
+  "final_task3_test_acc": 0.9671769411115708,
+  "final_avg_test_acc": 0.32239231370385696
+}

@@ -1,0 +1,10 @@
+{
+  "experiment_name": "fashionmnist_federated",
+  "num_rounds": 150,
+  "local_epochs": 5,
+  "num_clients": 3,
+  "final_val_acc": 0.9046666666666666,
+  "final_val_loss": 0.280009530266126,
+  "final_test_acc": 0.9051,
+  "final_test_loss": 0.272189080119133
+}

@@ -1,0 +1,70 @@
+python federated_main.py \
+  --dataset cifar \
+  --model cnn \
+  --num_classes 10 \
+  --num_channels 3 \
+  --num_users 3 \
+  --frac 1.0 \
+  --iid 1 \
+  --task_split 3,3,4 \
+  --epochs 100 \
+  --local_ep 5 \
+  --local_bs 32 \
+  --lr 0.001 \
+  --optimizer adam \
+  --gpu 0 \
+  --seed 42
+
+
+python federated_main.py \
+  --dataset cifar \
+  --model cnn \
+  --num_classes 10 \
+  --num_channels 3 \
+  --num_users 3 \
+  --frac 1.0 \
+  --iid 1 \
+  --task_split 2,2,2,2,2 \
+  --epochs 100 \
+  --local_ep 5 \
+  --local_bs 32 \
+  --lr 0.001 \
+  --optimizer adam \
+  --gpu 0 \
+  --seed 42
+
+
+  python federated_main.py \
+  --dataset fmnist \
+  --model cnn \
+  --num_classes 10 \
+  --num_channels 3 \
+  --num_users 3 \
+  --frac 1.0 \
+  --iid 1 \
+  --task_split 3,3,4 \
+  --epochs 100 \
+  --local_ep 5 \
+  --local_bs 32 \
+  --lr 0.001 \
+  --optimizer adam \
+  --gpu 0 \
+  --seed 42
+
+
+python federated_main.py \
+  --dataset fmnist \
+  --model cnn \
+  --num_classes 10 \
+  --num_channels 3 \
+  --num_users 3 \
+  --frac 1.0 \
+  --iid 1 \
+  --task_split 2,2,2,2,2 \
+  --epochs 100 \
+  --local_ep 5 \
+  --local_bs 32 \
+  --lr 0.001 \
+  --optimizer adam \
+  --gpu 0 \
+  --seed 42

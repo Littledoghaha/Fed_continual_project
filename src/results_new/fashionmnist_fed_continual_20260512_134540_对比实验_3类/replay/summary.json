@@ -1,0 +1,18 @@
+{
+  "experiment_name": "fashionmnist_fed_continual",
+  "use_replay": true,
+  "num_tasks": 3,
+  "num_rounds_per_phase": 100,
+  "local_epochs": 5,
+  "replay_fraction": 0.2,
+  "task_reference_acc": {
+    "0": 0.9743333333333334,
+    "1": 0.933,
+    "2": 0.86875
+  },
+  "final_forgetting": 0.14833333333333337,
+  "final_task1_test_acc": 0.8156666666666667,
+  "final_task2_test_acc": 0.795,
+  "final_task3_test_acc": 0.86875,
+  "final_avg_test_acc": 0.8264722222222223
+}

@@ -1,0 +1,9 @@
+{
+  "experiment_name": "fashionmnist_centralized",
+  "num_epochs": 150,
+  "final_val_acc": 0.931,
+  "final_val_loss": 0.21751230100790658,
+  "final_test_acc": 0.9264,
+  "final_test_loss": 0.24204306778907775,
+  "total_time_sec": 3096.7511966228485
+}
